@@ -36,8 +36,8 @@ We did take inspiration from the way Eric's Fire Simulator handles animation. We
 
 For example, boss plane moves vertically into screen, then moves horizontally and shoots at player. When plane is destroyed, explosion is created, which plays several frames, then removes itself from screen.
 
-### User manual
-+ [getting started](getting started)
+### User Manual
++ [Getting Started](Getting-Started)
 
 ### Assets
 
