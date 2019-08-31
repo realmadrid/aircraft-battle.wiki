@@ -12,7 +12,7 @@ We implement a game similar to Raiden, but with simpler game mechanism and a sta
 There is a scoreboard recording highest scores achieved by the player (the record is stored on filesystem and persists across app shutdown).
 
 **Screenshot (please wait while loading)**  
-<img src="/screenshots/1.gif" width="350">
+<img src="https://github.com/realmadrid/aircraft-battle/blob/master/screenshots/1.gif?raw=true" width="350">
 <img src="/screenshots/2.gif" width="350">
 <img src="/screenshots/3.gif" width="350">
 <img src="/screenshots/4.jpg" width="350">
