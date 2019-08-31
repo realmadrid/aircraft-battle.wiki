@@ -13,9 +13,9 @@ There is a scoreboard recording highest scores achieved by the player (the recor
 
 **Screenshot (please wait while loading)**  
 <img src="https://github.com/realmadrid/aircraft-battle/blob/master/screenshots/1.gif?raw=true" width="350">
-<img src="/screenshots/2.gif" width="350">
-<img src="/screenshots/3.gif" width="350">
-<img src="/screenshots/4.jpg" width="350">
+<img src="https://github.com/realmadrid/aircraft-battle/blob/master/screenshots/2.gif?raw=true" width="350">
+<img src="https://github.com/realmadrid/aircraft-battle/blob/master/screenshots/3.gif?raw=true" width="350">
+<img src="https://github.com/realmadrid/aircraft-battle/blob/master/screenshots/4.jpg?raw=true" width="350">
 
 ## Design Documentation 
 + [Design Summary](Design-summary)
@@ -28,7 +28,7 @@ Our game is inspired by Raiden. Modern inspiration is from a once very popular p
 
 Our design includes boss plane that fire bullets at player, and power ups to restore lost hp and increase player firepower (inspiration from Raiden).
 
-![plane game](/screenshots/5.jpg)
+![plane game](https://github.com/realmadrid/aircraft-battle/blob/master/screenshots/5.jpg?raw=true)
 
 ### Code
 
